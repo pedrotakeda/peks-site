@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>peks — Criação de Sites Inteligentes & Sob Medida</title>
+  <meta name="description" content="Desenvolvimento de sites inteligentes, rápidos e responsivos sob medida. Pagamento único, sem mensalidades de criação e atendimento online em Português, Espanhol e Inglês." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Inter"', 'system-ui', 'sans-serif'],
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-[#FBF9F5] text-[#27272A] font-sans antialiased selection:bg-[#10B981]/20 selection:text-[#064E3B]">
+
+  <!-- Cabeçalho Suave -->
+  <header class="bg-[#FBF9F5]/90 backdrop-blur-md border-b border-[#EAE4D9] sticky top-0 z-30">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between gap-4">
+      <a href="#" class="flex items-center gap-2.5 shrink-0">
+        <!-- Logo mantida com fundo azul-escuro -->
+        <div class="h-9 w-9 rounded-xl bg-[#0B1120] border border-[#10B981]/60 flex items-center justify-center shadow-2xs">
+          <svg width="18" height="18" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <text x="5" y="21" fill="#FFFFFF" font-family="Inter, sans-serif" font-weight="800" font-size="20">p</text>
+            <circle cx="20.5" cy="7.5" r="3.2" fill="#10B981"/>
+          </svg>
+        </div>
+        <div class="flex items-center">
+          <svg height="22" viewBox="0 0 64 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="peks">
+            <text x="0" y="24" fill="#18181B" font-family="Inter, sans-serif" font-weight="800" font-size="25" letter-spacing="-0.04em">peks</text>
+            <path d="M44.5 3.5C46.7 3.5 48.3 5.1 48.3 7.1C48.3 9.2 46.5 10.6 44.3 10.6H41.4L42.2 7.2C42.6 5.1 43.3 3.5 44.5 3.5Z" fill="#059669"/>
+          </svg>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-7 text-xs font-medium text-[#57534E]">
+        <a href="#servicos" class="hover:text-[#18181B] transition">O que faço</a>
+        <a href="#inteligentes" class="hover:text-[#18181B] transition">Sites Inteligentes</a>
+        <a href="#projetos" class="hover:text-[#18181B] transition">Prévias</a>
+        <a href="#faq" class="hover:text-[#18181B] transition">Dúvidas</a>
+        <a href="#contato" class="hover:text-[#18181B] transition">Contato</a>
+      </nav>
+
+      <a href="https://wa.me/5511989208919?text=Ol%C3%A1%20Pedro!%20Vi%20o%20site%20da%20peks%20e%20gostaria%20de%20saber%20mais%20sobre%20a%20cria%C3%A7%C3%A3o%20de%20um%20site." target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl bg-[#059669] hover:bg-[#047857] text-white text-xs font-semibold transition shadow-2xs shrink-0">
+        Falar no WhatsApp
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero Claro e Acolhedor -->
+  <section class="relative overflow-hidden bg-gradient-to-b from-[#FBF9F5] via-[#F4EFE6] to-[#FBF9F5] border-b border-[#EAE4D9]">
+    <div class="pointer-events-none absolute -top-20 right-10 w-80 h-80 rounded-full bg-emerald-200/35 blur-3xl"></div>
+    <div class="pointer-events-none absolute bottom-0 left-10 w-72 h-72 rounded-full bg-amber-200/35 blur-3xl"></div>
+
+    <div class="relative max-w-6xl mx-auto px-6 py-20 md:py-24 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+      <div class="lg:col-span-7 space-y-6">
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-50 border border-emerald-200/80 text-xs text-emerald-800 font-semibold">
+            <span class="w-2 h-2 rounded-full bg-[#10B981]"></span>
+            Pagamento único · Sem mensalidade de criação
+          </span>
+          <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white border border-[#E6DFD3] text-xs text-[#57534E] font-medium">
+            Atendimento online · PT · ES · EN
+          </span>
+        </div>
+
+        <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-[#18181B] leading-[1.12]">
+          Criação de <span class="font-serif italic font-semibold text-[#059669]">sites inteligentes</span> e sob medida para o seu negócio converter no Google.
+        </h1>
+
+        <p class="text-[#52525B] text-base sm:text-lg leading-relaxed max-w-2xl">
+          Sou <strong class="text-[#18181B]">Pedro Takeda</strong>, criador da <strong class="text-[#18181B]">peks</strong>. Desenvolvo páginas leves, elegantes e pensadas de forma inteligente para apresentar serviços, responder dúvidas comuns e levar o cliente direto ao seu WhatsApp — sem mensalidades de criação.
+        </p>
+
+        <div class="flex flex-wrap gap-3 pt-2">
+          <a href="https://wa.me/5511989208919?text=Ol%C3%A1%20Pedro!%20Vi%20o%20site%20da%20peks%20e%20gostaria%20de%20pedir%20uma%20pr%C3%A9via%20ou%20or%C3%A7amento." target="_blank" rel="noopener noreferrer" class="px-6 py-3.5 rounded-2xl bg-[#059669] hover:bg-[#047857] text-white text-sm font-bold transition shadow-sm">
+            Pedir prévia ou orçamento
+          </a>
+          <a href="#projetos" class="px-6 py-3.5 rounded-2xl bg-white hover:bg-[#F5F2EB] text-[#18181B] border border-[#DFD8CA] text-sm font-semibold transition">
+            Ver prévias no ar
+          </a>
+        </div>
+
+        <div class="pt-2 flex flex-wrap items-center gap-x-6 gap-y-2 text-xs text-[#71717A]">
+          <span>✦ Sem mensalidade de criação</span>
+          <span>✦ Pronto para celular e computador</span>
+          <span>✦ Português, Espanhol e Inglês</span>
+        </div>
+      </div>
+
+      <!-- Cartão lateral de entrega -->
+      <div class="lg:col-span-5">
+        <div class="bg-white border border-[#E6DFD3] rounded-3xl p-7 space-y-5 shadow-sm">
+          <div class="flex items-start justify-between gap-4 border-b border-[#F0ECE3] pb-4">
+            <div>
+              <p class="text-[11px] font-bold uppercase tracking-wider text-[#71717A]">O que acompanha a entrega</p>
+              <p class="text-xl sm:text-2xl font-extrabold text-[#18181B] mt-1">
+                Sob medida para o seu negócio
+              </p>
+              <p class="text-xs text-[#71717A] mt-0.5">Orçamento sob consulta · Opções em BRL, EUR ou USD</p>
+            </div>
+            <span class="px-2.5 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-[11px] font-semibold text-emerald-700 shrink-0">
+              Entrega ágil
+            </span>
+          </div>
+
+          <ul class="space-y-3.5 text-sm text-[#3F3F46]">
+            <li class="flex items-start gap-3">
+              <span class="text-[#059669] font-bold mt-0.5">✓</span>
+              <span><strong>Arquitetura inteligente:</strong> hierarquia clara para destacar o que o cliente busca e reduzir atritos no contato.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="text-[#059669] font-bold mt-0.5">✓</span>
+              <span><strong>Botões contextuais de WhatsApp & Maps:</strong> mensagem inicial pronta, horários visíveis e rota em um clique.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="text-[#059669] font-bold mt-0.5">✓</span>
+              <span><strong>Prévia antes de fechar & domínio próprio:</strong> você avalia o layout funcionando antes de publicar no seu endereço oficial.</span>
+            </li>
+          </ul>
+
+          <div class="pt-3 border-t border-[#F0ECE3] flex items-center justify-between gap-2 text-xs text-[#71717A]">
+            <a href="mailto:pekscriacaosite@gmail.com" class="text-[#18181B] hover:text-[#059669] transition font-medium truncate">
+              pekscriacaosite@gmail.com
+            </a>
+            <button type="button" onclick="copyEmail(this)" class="px-2.5 py-1 rounded-lg bg-[#F5F2EB] hover:bg-[#EAE4D9] text-[#27272A] font-medium transition cursor-pointer shrink-0">
+              Copiar e-mail
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- O que faço -->
+  <section id="servicos" class="max-w-6xl mx-auto px-6 py-20 space-y-10">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+      <div class="max-w-2xl space-y-2">
+        <p class="text-xs font-bold uppercase tracking-widest text-[#059669]">O que eu faço</p>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-[#18181B] tracking-tight">
+          Soluções claras e diretas para transformar visitas em clientes
+        </h2>
+      </div>
+      <p class="text-xs sm:text-sm text-[#71717A]">
+        Projetos enxutos ou completos, alinhados ao seu objetivo
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="bg-white border border-[#E8E2D7] hover:border-emerald-300/80 rounded-3xl p-7 space-y-3.5 shadow-2xs transition">
+        <div class="w-10 h-10 rounded-2xl bg-emerald-50 border border-emerald-200/80 text-[#059669] flex items-center justify-center font-bold text-sm">01</div>
+        <h3 class="text-lg font-bold text-[#18181B]">Sites Institucionais</h3>
+        <p class="text-sm text-[#57534E] leading-relaxed">
+          Apresentação completa do negócio, serviços, tabela de preços ou cardápio, avaliações de clientes, horários por dia e localização exata.
+        </p>
+      </div>
+
+      <div class="bg-white border border-[#E8E2D7] hover:border-emerald-300/80 rounded-3xl p-7 space-y-3.5 shadow-2xs transition">
+        <div class="w-10 h-10 rounded-2xl bg-emerald-50 border border-emerald-200/80 text-[#059669] flex items-center justify-center font-bold text-sm">02</div>
+        <h3 class="text-lg font-bold text-[#18181B]">Landing Pages de Conversão</h3>
+        <p class="text-sm text-[#57534E] leading-relaxed">
+          Páginas enxutas e rápidas focadas em gerar orçamentos, agendamentos ou encomendas direto no seu WhatsApp a partir do Google ou redes sociais.
+        </p>
+      </div>
+
+      <div class="bg-white border border-[#E8E2D7] hover:border-emerald-300/80 rounded-3xl p-7 space-y-3.5 shadow-2xs transition">
+        <div class="w-10 h-10 rounded-2xl bg-emerald-50 border border-emerald-200/80 text-[#059669] flex items-center justify-center font-bold text-sm">03</div>
+        <h3 class="text-lg font-bold text-[#18181B]">Renovação & Domínio Próprio</h3>
+        <p class="text-sm text-[#57534E] leading-relaxed">
+          Substituição de links antigos, páginas lentas ou sites desatualizados por uma experiência limpa, leve e conectada ao seu domínio oficial.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Criação de Sites Inteligentes & Como Funciona -->
+  <section id="inteligentes" class="bg-[#F3EFE8] border-y border-[#E6DFD3]">
+    <div class="max-w-6xl mx-auto px-6 py-20 space-y-14">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-6 space-y-3">
+          <p class="text-xs font-bold uppercase tracking-widest text-[#059669]">Criação de Sites Inteligentes</p>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-[#18181B] tracking-tight">
+            Mais do que bonito: um site pensado para responder e converter
+          </h2>
+          <p class="text-sm sm:text-base text-[#57534E] leading-relaxed">
+            Cada projeto é estruturado com lógica comercial e apoio de ferramentas inteligentes para organizar informações essenciais, antecipar dúvidas frequentes e entregar a mensagem certa no momento em que o cliente decide falar com você.
+          </p>
+        </div>
+
+        <div class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div class="p-5 rounded-2xl bg-white border border-[#E6DFD3] space-y-1.5 shadow-2xs">
+            <p class="text-xs font-bold text-[#059669]">01 · Estrutura guiada</p>
+            <h3 class="text-sm font-bold text-[#18181B]">Foco no que importa primeiro</h3>
+            <p class="text-xs text-[#57534E] leading-relaxed">
+              Informações-chave, provas de confiança e chamadas de ação posicionadas onde o visitante realmente olha.
+            </p>
+          </div>
+          <div class="p-5 rounded-2xl bg-white border border-[#E6DFD3] space-y-1.5 shadow-2xs">
+            <p class="text-xs font-bold text-[#059669]">02 · Menos atrito no contato</p>
+            <h3 class="text-sm font-bold text-[#18181B]">WhatsApp já contextualizado</h3>
+            <p class="text-xs text-[#57534E] leading-relaxed">
+              O cliente abre a conversa já informando o serviço ou dúvida, facilitando o fechamento rápido.
+            </p>
+          </div>
+          <div class="p-5 rounded-2xl bg-white border border-[#E6DFD3] space-y-1.5 shadow-2xs">
+            <p class="text-xs font-bold text-[#059669]">03 · FAQ inteligente</p>
+            <h3 class="text-sm font-bold text-[#18181B]">Objeções resolvidas na página</h3>
+            <p class="text-xs text-[#57534E] leading-relaxed">
+              Horários, prazos, formas de atendimento e localização claros para evitar perguntas repetitivas.
+            </p>
+          </div>
+          <div class="p-5 rounded-2xl bg-white border border-[#E6DFD3] space-y-1.5 shadow-2xs">
+            <p class="text-xs font-bold text-[#059669]">04 · Leve e adaptável</p>
+            <h3 class="text-sm font-bold text-[#18181B]">Pronto para o mobile</h3>
+            <p class="text-xs text-[#57534E] leading-relaxed">
+              Barra rápida no celular e leitura limpa em qualquer tela, ideal para quem busca no Google Maps.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3 Passos -->
+      <div class="pt-8 border-t border-[#E2DBD0] grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="p-6 rounded-3xl bg-white border border-[#E6DFD3] space-y-2 shadow-2xs">
+          <span class="text-xs font-bold text-[#059669]">Etapa 1</span>
+          <h3 class="font-bold text-base text-[#18181B]">Prévia visual sem compromisso</h3>
+          <p class="text-sm text-[#57534E] leading-relaxed">
+            Alinhamos os dados do seu negócio e monto uma prévia navegável para você avaliar o visual e a estrutura antes de fechar.
+          </p>
+        </div>
+
+        <div class="p-6 rounded-3xl bg-white border border-[#E6DFD3] space-y-2 shadow-2xs">
+          <span class="text-xs font-bold text-[#059669]">Etapa 2</span>
+          <h3 class="font-bold text-base text-[#18181B]">Refinamento sob medida</h3>
+          <p class="text-sm text-[#57534E] leading-relaxed">
+            Ajustamos textos, serviços, preços ou cardápio, cores e links de contato até ficar exatamente como você precisa.
+          </p>
+        </div>
+
+        <div class="p-6 rounded-3xl bg-white border border-[#E6DFD3] space-y-2 shadow-2xs">
+          <span class="text-xs font-bold text-[#059669]">Etapa 3</span>
+          <h3 class="font-bold text-base text-[#18181B]">Publicação no seu domínio</h3>
+          <p class="text-sm text-[#57534E] leading-relaxed">
+            Após aprovação e pagamento único, o site vai ao ar pronto para conectar ao seu domínio e divulgar no Google e redes sociais.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Prévias Reais / Demonstrativas -->
+  <section id="projetos" class="max-w-6xl mx-auto px-6 py-20 space-y-10">
+    <div class="flex flex-wrap items-end justify-between gap-4">
+      <div class="space-y-2">
+        <p class="text-xs font-bold uppercase tracking-widest text-[#059669]">Portfólio & Prévias ao Vivo</p>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-[#18181B] tracking-tight">
+          Exemplos publicados para diferentes segmentos
+        </h2>
+      </div>
+      <p class="text-xs text-[#71717A]">Prévias demonstrativas criadas para ilustrar estrutura, ritmo visual e conversão</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <!-- Prévia 1: Torra & Pão -->
+      <article class="bg-white border border-[#E8E2D7] hover:border-emerald-300/80 rounded-3xl p-6 flex flex-col justify-between space-y-6 shadow-2xs transition">
+        <div class="space-y-2.5">
+          <div class="flex items-center justify-between gap-2">
+            <span class="inline-block text-[11px] font-semibold px-2.5 py-1 rounded-full bg-[#F5F2EB] text-[#57534E]">Cafetaria & Padaria</span>
+            <span class="text-[10px] font-bold uppercase tracking-wider text-[#059669]">Prévia</span>
+          </div>
+          <h3 class="text-lg font-bold text-[#18181B]">Torra & Pão — Cafetaria Artesanal</h3>
+          <p class="text-sm text-[#57534E] leading-relaxed">
+            Página editorial com ementa organizada, avaliações de clientes, horários e acesso rápido a encomendas e rota.
+          </p>
+        </div>
+        <a href="https://pedrotakeda.github.io/previas/torra-pao.html" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-between w-full px-4 py-3 rounded-xl bg-[#18181B] hover:bg-[#059669] text-white text-xs font-semibold transition">
+          <span>Abrir prévia ao vivo</span>
+          <span>↗</span>
+        </a>
+      </article>
+
+      <!-- Prévia 2: Instituto Vita -->
+      <article class="bg-white border border-[#E8E2D7] hover:border-emerald-300/80 rounded-3xl p-6 flex flex-col justify-between space-y-6 shadow-2xs transition">
+        <div class="space-y-2.5">
+          <div class="flex items-center justify-between gap-2">
+            <span class="inline-block text-[11px] font-semibold px-2.5 py-1 rounded-full bg-[#F5F2EB] text-[#57534E]">Saúde & Odontologia</span>
+            <span class="text-[10px] font-bold uppercase tracking-wider text-[#059669]">Prévia</span>
+          </div>
+          <h3 class="text-lg font-bold text-[#18181B]">Instituto Vita — Saúde & Odontologia</h3>
+          <p class="text-sm text-[#57534E] leading-relaxed">
+            Estrutura limpa e confiável destacando especialidades, avaliações de pacientes, localização e agendamento direto pelo WhatsApp.
+          </p>
+        </div>
+        <a href="https://pedrotakeda.github.io/previas/instituto-vita.html" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-between w-full px-4 py-3 rounded-xl bg-[#18181B] hover:bg-[#059669] text-white text-xs font-semibold transition">
+          <span>Abrir prévia ao vivo</span>
+          <span>↗</span>
+        </a>
+      </article>
+
+      <!-- Prévia 3: Taller Norte -->
+      <article class="bg-white border border-[#E8E2D7] hover:border-emerald-300/80 rounded-3xl p-6 flex flex-col justify-between space-y-6 shadow-2xs transition">
+        <div class="space-y-2.5">
+          <div class="flex items-center justify-between gap-2">
+            <span class="inline-block text-[11px] font-semibold px-2.5 py-1 rounded-full bg-[#F5F2EB] text-[#57534E]">Automóvel & Serviços</span>
+            <span class="text-[10px] font-bold uppercase tracking-wider text-[#059669]">Prévia</span>
+          </div>
+          <h3 class="text-lg font-bold text-[#18181B]">Taller Norte — Mecánica & Diagnóstico</h3>
+          <p class="text-sm text-[#57534E] leading-relaxed">
+            Página objetiva com serviços em destaque, avaliações, pedido de orçamento rápido via WhatsApp e rota no Google Maps.
+          </p>
+        </div>
+        <a href="https://pedrotakeda.github.io/previas/taller-norte.html" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-between w-full px-4 py-3 rounded-xl bg-[#18181B] hover:bg-[#059669] text-white text-xs font-semibold transition">
+          <span>Abrir prévia ao vivo</span>
+          <span>↗</span>
+        </a>
+      </article>
+    </div>
+  </section>
+
+  <!-- Perguntas Frequentes (FAQ) -->
+  <section id="faq" class="bg-[#F3EFE8] border-t border-[#E6DFD3]">
+    <div class="max-w-4xl mx-auto px-6 py-20 space-y-8">
+      <div class="space-y-2 text-center">
+        <p class="text-xs font-bold uppercase tracking-widest text-[#059669]">Dúvidas Frequentes</p>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-[#18181B] tracking-tight">Perguntas comuns antes de começar</h2>
+      </div>
+
+      <div class="space-y-4">
+        <div class="p-6 rounded-2xl bg-white border border-[#E6DFD3] space-y-1.5 shadow-2xs">
+          <h3 class="font-bold text-sm text-[#18181B]">Preciso pagar mensalidade pela criação do site?</h3>
+          <p class="text-sm text-[#57534E] leading-relaxed">
+            Não. A criação tem pagamento único, sem mensalidades de agência. Caso queira vincular um endereço personalizado, você mantém controle sobre o seu domínio próprio.
+          </p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-white border border-[#E6DFD3] space-y-1.5 shadow-2xs">
+          <h3 class="font-bold text-sm text-[#18181B]">Em quanto tempo o site fica pronto?</h3>
+          <p class="text-sm text-[#57534E] leading-relaxed">
+            A primeira prévia visual costuma ficar pronta rapidamente após o alinhamento das informações. Assim que você aprovar os textos e ajustes finais, avançamos para a publicação.
+          </p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-white border border-[#E6DFD3] space-y-1.5 shadow-2xs">
+          <h3 class="font-bold text-sm text-[#18181B]">Como funciona o atendimento à distância e em outros idiomas?</h3>
+          <p class="text-sm text-[#57534E] leading-relaxed">
+            Todo o processo é 100% online, com textos adaptados ao idioma do seu público (Português, Espanhol ou Inglês) e opções de pagamento facilitadas.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contato Suave e Destacado -->
+  <section id="contato" class="max-w-6xl mx-auto px-6 py-20">
+    <div class="bg-white border border-[#E2DBD0] rounded-3xl p-8 sm:p-12 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8 shadow-sm">
+      <div class="space-y-3 max-w-xl">
+        <p class="text-xs font-bold uppercase tracking-widest text-[#059669]">Vamos conversar</p>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-[#18181B] tracking-tight">Quer um site inteligente e profissional para o seu negócio?</h2>
+        <p class="text-sm sm:text-base text-[#57534E] leading-relaxed">
+          Me envie o nome da sua empresa e o que você precisa. Podemos montar uma prévia para você avaliar sem compromisso.
+        </p>
+        <div class="pt-1 flex flex-wrap items-center gap-x-5 gap-y-2 text-xs text-[#71717A]">
+          <span>WhatsApp: <strong class="text-[#18181B]">+55 (11) 98920-8919</strong></span>
+          <span class="inline-flex items-center gap-2">
+            <span>E-mail: <strong class="text-[#18181B]">pekscriacaosite@gmail.com</strong></span>
+            <button type="button" onclick="copyEmail(this)" class="px-2 py-0.5 rounded-md bg-[#F5F2EB] hover:bg-[#EAE4D9] text-[#27272A] font-medium transition cursor-pointer">
+              Copiar
+            </button>
+          </span>
+        </div>
+      </div>
+
+      <div class="flex flex-col gap-2.5 w-full lg:w-auto shrink-0">
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+          <a href="https://wa.me/5511989208919?text=Ol%C3%A1%20Pedro!%20Vi%20o%20site%20da%20peks%20e%20gostaria%20de%20saber%20mais%20sobre%20a%20cria%C3%A7%C3%A3o%20de%20um%20site." target="_blank" rel="noopener noreferrer" class="px-5 py-3.5 rounded-2xl bg-[#059669] hover:bg-[#047857] text-white text-xs sm:text-sm font-bold text-center transition shadow-2xs">
+            WhatsApp (PT)
+          </a>
+          <a href="https://wa.me/5511989208919?text=%C2%A1Hola%20Pedro!%20Vi%20la%20web%20de%20peks%20y%20me%20gustar%C3%ADa%20saber%20m%C3%A1s%20sobre%20la%20creaci%C3%B3n%20de%20una%20web." target="_blank" rel="noopener noreferrer" class="px-5 py-3.5 rounded-2xl bg-[#FBF9F5] hover:bg-[#F3EFE8] text-[#18181B] border border-[#DFD8CA] text-xs sm:text-sm font-semibold text-center transition">
+            WhatsApp (ES)
+          </a>
+          <a href="https://wa.me/5511989208919?text=Hi%20Pedro!%20I%20saw%20the%20peks%20website%20and%20would%20like%20to%20know%20more%20about%20building%20a%20website." target="_blank" rel="noopener noreferrer" class="px-5 py-3.5 rounded-2xl bg-[#FBF9F5] hover:bg-[#F3EFE8] text-[#18181B] border border-[#DFD8CA] text-xs sm:text-sm font-semibold text-center transition">
+            WhatsApp (EN)
+          </a>
+        </div>
+        <a href="mailto:pekscriacaosite@gmail.com?subject=Or%C3%A7amento%20de%20Site%20-%20peks" class="px-6 py-3 rounded-2xl bg-[#FBF9F5] hover:bg-[#F3EFE8] text-[#3F3F46] border border-[#E6DFD3] text-xs font-semibold text-center transition">
+          Enviar E-mail
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Rodapé -->
+  <footer class="border-t border-[#EAE4D9] bg-[#FBF9F5]">
+    <div class="max-w-6xl mx-auto px-6 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#71717A]">
+      <div class="flex items-center gap-2">
+        <span class="font-extrabold text-[#18181B]">peks</span>
+        <span>·</span>
+        <span>Sites Inteligentes por Pedro Takeda</span>
+      </div>
+      <p>© 2026 peks. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script>
+    function copyEmail(btn) {
+      navigator.clipboard.writeText('pekscriacaosite@gmail.com').then(() => {
+        const original = btn.textContent;
+        btn.textContent = 'Copiado!';
+        setTimeout(() => {
+          btn.textContent = original;
+        }, 1800);
+      });
+    }
+  </script>
+
+</body>
+</html>
